@@ -24,13 +24,12 @@ instalar.addEventListener("click", function () {
 
 var botonAcceso = document.getElementById("acceso-boton");
 var panelAcceso = document.getElementById("acceso-panel");
-var ajustes = { texto: false, contraste: false, enlaces: false, movimiento: false };
+var ajustes = { contraste: false, tacto: false, enfoque: false };
 
 function aplicarAjustes() {
-  document.documentElement.classList.toggle("texto-grande", ajustes.texto);
   document.documentElement.classList.toggle("contraste", ajustes.contraste);
-  document.documentElement.classList.toggle("enlaces", ajustes.enlaces);
-  document.documentElement.classList.toggle("menos-movimiento", ajustes.movimiento);
+  document.documentElement.classList.toggle("tacto", ajustes.tacto);
+  document.documentElement.classList.toggle("enfoque", ajustes.enfoque);
   var opciones = panelAcceso.querySelectorAll("button[data-ajuste]");
   for (var i = 0; i < opciones.length; i++) {
     var cual = opciones[i].getAttribute("data-ajuste");
@@ -41,10 +40,9 @@ function aplicarAjustes() {
 
 try {
   var guardado = JSON.parse(localStorage.getItem("utom-acceso") || "{}");
-  ajustes.texto = !!guardado.texto;
   ajustes.contraste = !!guardado.contraste;
-  ajustes.enlaces = !!guardado.enlaces;
-  ajustes.movimiento = !!guardado.movimiento;
+  ajustes.tacto = !!guardado.tacto;
+  ajustes.enfoque = !!guardado.enfoque;
 } catch (error) {}
 
 aplicarAjustes();
@@ -64,7 +62,7 @@ panelAcceso.addEventListener("click", function (evento) {
   if (!opcion) return;
   var cual = opcion.getAttribute("data-ajuste");
   if (cual === "restablecer") {
-    ajustes = { texto: false, contraste: false, enlaces: false, movimiento: false };
+    ajustes = { contraste: false, tacto: false, enfoque: false };
   } else {
     ajustes[cual] = !ajustes[cual];
   }
