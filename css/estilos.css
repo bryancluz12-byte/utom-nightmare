@@ -16,7 +16,6 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
-  padding-bottom: 6rem;
   background:
     radial-gradient(ellipse 70% 40% at 12% 0%, rgba(143, 52, 54, 0.18), transparent 55%),
     var(--fondo);
@@ -236,28 +235,6 @@ h3 {
 
 .nota { margin-top: 1.3rem; font-size: 0.98rem; }
 
-.teclas {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.55rem;
-  margin: 1.3rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.teclas li {
-  font-family: var(--ui);
-  font-size: 0.82rem;
-  color: var(--suave);
-  border: 1px solid var(--linea);
-  padding: 0.5rem 0.75rem;
-}
-
-.teclas span {
-  color: var(--texto);
-  margin-right: 0.4rem;
-}
-
 .linea {
   list-style: none;
   margin: 2.2rem 0 0;
@@ -416,126 +393,6 @@ h3 {
 
   .pie { flex-direction: column; }
   .pie p:last-child { text-align: left; }
-}
-
-.acceso {
-  position: fixed;
-  right: 1.5rem;
-  bottom: 1.5rem;
-  z-index: 40;
-  display: flex;
-  flex-direction: column;
-  align-items: stretch;
-  width: min(16.5rem, calc(100vw - 3rem));
-  filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.45));
-}
-
-.acceso-boton {
-  min-height: 3rem;
-  min-width: 3rem;
-  padding: 0.7rem 1rem;
-  border: 0;
-  border-radius: 999px;
-  background: #e7e1d8;
-  color: #121110;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.55rem;
-  font-family: var(--ui);
-  font-size: 0.95rem;
-  line-height: 1;
-}
-
-.acceso-boton svg {
-  width: 1.25rem;
-  height: 1.25rem;
-  flex: 0 0 auto;
-  fill: none;
-  stroke: currentColor;
-  stroke-width: 1.8;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-}
-
-.acceso-boton circle { fill: currentColor; stroke: none; }
-
-.acceso-boton:focus-visible {
-  outline: 3px solid #ffffff;
-  outline-offset: 4px;
-}
-
-.acceso-panel {
-  margin-bottom: 0.55rem;
-  padding: 0.75rem;
-  background: #1a1817;
-  border: 1px solid rgba(231, 225, 216, 0.5);
-  border-radius: 0.9rem;
-  display: grid;
-  gap: 0.4rem;
-}
-
-.acceso-panel[hidden] { display: none; }
-
-.acceso-panel p {
-  margin: 0 0 0.2rem;
-  font-family: var(--ui);
-  font-size: 0.72rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: #e7e1d8;
-}
-
-.acceso-panel button {
-  min-height: 2.75rem;
-  padding: 0.55rem 0.75rem;
-  text-align: left;
-  border: 1px solid rgba(231, 225, 216, 0.28);
-  background: transparent;
-  color: #e7e1d8;
-  font-family: var(--ui);
-  font-size: 0.95rem;
-  cursor: pointer;
-}
-
-.acceso-panel button[aria-pressed="true"] {
-  background: #e7e1d8;
-  color: #121110;
-  border-color: #e7e1d8;
-}
-
-.acceso-panel button:focus-visible {
-  outline: 3px solid #ffffff;
-  outline-offset: 2px;
-}
-
-html.contraste {
-  --fondo: #000000;
-  --fondo-2: #000000;
-  --texto: #ffffff;
-  --suave: #f3f3f3;
-  --linea: rgba(255, 255, 255, 0.5);
-}
-html.contraste body { background: #000000; }
-html.tacto .menu a,
-html.tacto .lugares li,
-html.tacto .teclas li,
-html.tacto .instalar,
-html.tacto .acceso-panel button {
-  min-height: 2.75rem;
-  min-width: 2.75rem;
-}
-html.tacto .menu a,
-html.tacto .lugares li,
-html.tacto .teclas li {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
-html.enfoque :focus-visible {
-  outline: 3px solid #ffffff;
-  outline-offset: 4px;
 }
 
 @media (prefers-reduced-motion: reduce) {
