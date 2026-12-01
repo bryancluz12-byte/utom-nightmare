@@ -1,4 +1,4 @@
-var CACHE = "utom-nightmare-v4";
+var CACHE = "utom-nightmare-v5";
 var ARCHIVOS = [
   "./",
   "./index.html",

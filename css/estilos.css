@@ -235,6 +235,28 @@ h3 {
 
 .nota { margin-top: 1.3rem; font-size: 0.98rem; }
 
+.teclas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 1.3rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.teclas li {
+  font-family: var(--ui);
+  font-size: 0.82rem;
+  color: var(--suave);
+  border: 1px solid var(--linea);
+  padding: 0.5rem 0.75rem;
+}
+
+.teclas span {
+  color: var(--texto);
+  margin-right: 0.4rem;
+}
+
 .linea {
   list-style: none;
   margin: 2.2rem 0 0;
