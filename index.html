@@ -218,7 +218,7 @@
         </article>
         <article>
           <h3>Esta página</h3>
-          <p>Se puede recorrer con el teclado. Las imágenes tienen descripción. Si el sistema pide menos movimiento, la página no se anima.</p>
+          <p>El botón de accesibilidad está siempre abajo a la derecha. Se abre con el ratón o con Tab y Enter, y deja el texto más grande, el contraste más alto o los enlaces subrayados.</p>
         </article>
       </div>
       <ul class="teclas">
@@ -260,6 +260,24 @@
     <p>UTOM Nightmare</p>
     <p>Aplicación web del juego. Se puede instalar y, después de abrirla una vez, sigue disponible sin conexión.</p>
   </footer>
+
+  <div class="acceso">
+    <div class="acceso-panel" id="acceso-panel" hidden>
+      <p id="acceso-titulo">Accesibilidad</p>
+      <button type="button" data-ajuste="texto">Texto más grande</button>
+      <button type="button" data-ajuste="contraste">Contraste alto</button>
+      <button type="button" data-ajuste="enlaces">Subrayar enlaces</button>
+      <button type="button" data-ajuste="movimiento">Menos movimiento</button>
+      <button type="button" data-ajuste="restablecer">Restablecer</button>
+    </div>
+    <button class="acceso-boton" id="acceso-boton" type="button" aria-expanded="false" aria-controls="acceso-panel">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="4.5" r="2"></circle>
+        <path d="M4 9h16M12 9v11M12 13l-5 7M12 13l5 7"></path>
+      </svg>
+      <span class="acceso-nombre">Accesibilidad</span>
+    </button>
+  </div>
 
   <script src="js/app.js"></script>
 </body>

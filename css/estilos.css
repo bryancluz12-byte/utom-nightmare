@@ -16,6 +16,7 @@ html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
+  padding-bottom: 6rem;
   background:
     radial-gradient(ellipse 70% 40% at 12% 0%, rgba(143, 52, 54, 0.18), transparent 55%),
     var(--fondo);
@@ -416,6 +417,112 @@ h3 {
   .pie { flex-direction: column; }
   .pie p:last-child { text-align: left; }
 }
+
+.acceso {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 30;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.6rem;
+}
+
+.acceso-boton {
+  width: 3rem;
+  height: 3rem;
+  min-width: 3rem;
+  min-height: 3rem;
+  padding: 0;
+  border: 0;
+  border-radius: 999px;
+  background: #e7e1d8;
+  color: #121110;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+.acceso-boton svg {
+  width: 1.45rem;
+  height: 1.45rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.acceso-boton circle { fill: currentColor; stroke: none; }
+
+.acceso-nombre {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.acceso-boton:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 4px;
+}
+
+.acceso-panel {
+  width: min(16rem, calc(100vw - 2.5rem));
+  padding: 0.85rem;
+  background: #1a1817;
+  border: 1px solid rgba(231, 225, 216, 0.45);
+  display: grid;
+  gap: 0.45rem;
+}
+
+.acceso-panel[hidden] { display: none; }
+
+.acceso-panel p {
+  margin: 0 0 0.2rem;
+  font-family: var(--ui);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #e7e1d8;
+}
+
+.acceso-panel button {
+  min-height: 2.75rem;
+  padding: 0.55rem 0.75rem;
+  text-align: left;
+  border: 1px solid rgba(231, 225, 216, 0.28);
+  background: transparent;
+  color: #e7e1d8;
+  font-family: var(--ui);
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.acceso-panel button[aria-pressed="true"] {
+  background: #e7e1d8;
+  color: #121110;
+  border-color: #e7e1d8;
+}
+
+.acceso-panel button:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 2px;
+}
+
+html.texto-grande { font-size: 118%; }
+html.contraste {
+  --fondo: #000000;
+  --fondo-2: #000000;
+  --texto: #ffffff;
+  --suave: #f3f3f3;
+  --linea: rgba(255, 255, 255, 0.5);
+}
+html.contraste body { background: #000000; }
+html.enlaces a { text-decoration: underline; text-underline-offset: 0.18em; }
+html.menos-movimiento { scroll-behavior: auto; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
