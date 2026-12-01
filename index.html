@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121110">
+  <meta name="description" content="UTOM Nightmare es un juego de terror en 3D. Eres el guardia de la noche en la escuela y tienes que llegar a las 6 de la mañana.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="UTOM">
+  <title>UTOM Nightmare</title>
+  <link rel="icon" href="icons/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="barra">
+    <a class="marca" href="#inicio">UTOM</a>
+    <nav class="menu" aria-label="Secciones">
+      <a href="#juego">El juego</a>
+      <a href="#noche">La noche</a>
+      <a href="#presencias">Presencias</a>
+      <a href="#equipo">Equipo</a>
+    </nav>
+    <button class="instalar" id="instalar" type="button" hidden>Instalar</button>
+  </header>
+
+  <main id="contenido">
+    <section class="portada" id="inicio">
+      <div class="portada-texto">
+        <p class="ceja">Juego de terror en 3D</p>
+        <img class="logo" src="img/logo.png" alt="UTOM Nightmare">
+        <p class="lead">Eres el guardia de la noche en la escuela. La puerta empieza abierta, la batería no alcanza para todo y el reloj corre hasta las 6 de la mañana.</p>
+      </div>
+      <dl class="cifras">
+        <div>
+          <dt>Noches</dt>
+          <dd>4</dd>
+        </div>
+        <div>
+          <dt>Cada noche</dt>
+          <dd>3 min</dd>
+        </div>
+        <div>
+          <dt>Cámaras</dt>
+          <dd>4</dd>
+        </div>
+        <div>
+          <dt>Presencias</dt>
+          <dd>5</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="bloque" id="juego">
+      <p class="ceja">01 — El juego</p>
+      <h2>La escuela no se queda sola.</h2>
+      <div class="columnas">
+        <p>UTOM Nightmare ocurre de noche, dentro de la escuela. El jugador está en la oficina y vigila el edificio con un monitor, una linterna y una puerta de metal.</p>
+        <p>No hay que recorrer el mapa. Hay que decidir qué mirar y cuándo cerrar. Si la batería se acaba, la puerta se abre sola.</p>
+      </div>
+      <ul class="lugares">
+        <li>Oficina</li>
+        <li>Pasillo</li>
+        <li>Entrada</li>
+        <li>Escaleras</li>
+        <li>Salón</li>
+      </ul>
+    </section>
+
+    <section class="bloque" id="noche">
+      <p class="ceja">02 — Cómo se juega</p>
+      <h2>Cuatro cosas, una sola batería.</h2>
+      <div class="rejilla">
+        <article>
+          <h3>Puerta</h3>
+          <p>Empieza abierta. Cerrarla es la defensa, y es lo que más gasta. Si la batería se acaba, se va la luz y la puerta se abre.</p>
+        </article>
+        <article>
+          <h3>Linterna</h3>
+          <p>Se prende con F o con el clic derecho. Gasta batería. Es lo único que hace retirarse a Sombra. Si alumbras al Ente, se enoja.</p>
+        </article>
+        <article>
+          <h3>Cámaras</h3>
+          <p>El monitor de la oficina muestra el pasillo, la entrada, las escaleras y el salón. Se cambian con las teclas 1 a 4. Esc cierra el monitor.</p>
+        </article>
+        <article>
+          <h3>Radio</h3>
+          <p>Suena en la oficina y gasta batería. Mientras está encendida, el reloj corre más rápido. En la noche 4, el final pasa por esa radio.</p>
+        </article>
+      </div>
+      <p class="nota">La tecla L enciende o apaga las luces de la entrada, las escaleras y el salón. Las luces del pasillo parpadean solas, de vez en cuando.</p>
+    </section>
+
+    <section class="bloque" id="entrar">
+      <p class="ceja">03 — Antes de entrar</p>
+      <h2>El menú ya es de noche.</h2>
+      <div class="columnas">
+        <p>La pantalla de inicio muestra la escuela con lluvia y truenos. Ahí se ve en qué noche vas. Jugar continúa esa noche. Nueva partida la regresa a la noche 1. Salir cierra el juego.</p>
+        <p>Antes de la oficina hay una advertencia: conviene usar audífonos, porque se oyen los pasos, la radio y lo que se acerca. También avisa que hay oscuridad, sonidos fuertes y apariciones de golpe. Después se ve un periódico y empieza la noche.</p>
+      </div>
+    </section>
+
+    <section class="bloque" id="bateria">
+      <p class="ceja">04 — La batería</p>
+      <h2>No alcanza para todo.</h2>
+      <div class="columnas">
+        <p>La linterna, las cámaras, la radio y la puerta cerrada salen de la misma batería. La puerta es el gasto más grande. Si la dejas cerrada y además miras las cámaras con la linterna prendida, se acaba pronto.</p>
+        <p>Cuando baja demasiado, se va la luz, la puerta se abre sola y alguien entra. La radio adelanta el reloj, así que sirve para acortar la noche, pero no es gratis.</p>
+      </div>
+      <p class="nota">Quien llega a la oficina toca la puerta. Si no lo viste en la cámara del pasillo, toca una vez. Si ya lo viste, insiste más. Si la puerta está abierta cuando llega, entra.</p>
+    </section>
+
+    <section class="bloque" id="noches">
+      <p class="ceja">05 — Las noches</p>
+      <h2>De las 12 a las 6.</h2>
+      <p class="ancho">Cada noche dura tres minutos reales. El reloj marca doce, una, dos, tres, cuatro, cinco y seis. Si llegas a las 6, ganas. Si te atrapan, vuelves al menú y la noche no avanza.</p>
+      <ol class="linea">
+        <li>
+          <span>Noche 1</span>
+          <p>El ritmo es más lento. Solo salen Ing y Bio.</p>
+        </li>
+        <li>
+          <span>Noche 2</span>
+          <p>Entra el Chef. La escuela se mueve más rápido.</p>
+        </li>
+        <li>
+          <span>Noche 3</span>
+          <p>Sombra y el Ente aparecen desde el inicio. Ella manda. Él es su mano derecha.</p>
+        </li>
+        <li>
+          <span>Noche 4</span>
+          <p>La más pesada. Si llegas a las 6, se ve el final y el juego regresa al menú de inicio. La partida vuelve a la noche 1.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="bloque" id="presencias">
+      <p class="ceja">06 — Presencias</p>
+      <h2>El diseño de quienes caminan la escuela.</h2>
+      <p class="ancho">Estos son los cinco modelos del juego, con la ropa y la cara con las que aparecen en la oficina.</p>
+
+      <article class="ficha">
+        <img src="img/ing.png" alt="Ing, con playera negra, lentes oscuros y la boca abierta">
+        <div>
+          <p class="ceja">Noche 1</p>
+          <h3>Ing</h3>
+          <p>Playera negra con marcas rojas, jeans rotos, botas y lentes oscuros. La boca se le abre de más. Sale desde la primera noche. Se le oye la risa y el aliento cuando se acerca por el pasillo.</p>
+        </div>
+      </article>
+
+      <article class="ficha">
+        <img src="img/bio.png" alt="Bio, con bata blanca manchada y un ojo rojo">
+        <div>
+          <p class="ceja">Noche 1</p>
+          <h3>Bio</h3>
+          <p>Bata blanca manchada, cabello oscuro y un ojo que brilla. También sale desde la primera noche. En las cámaras se le oye, y al correr se oyen los pasos.</p>
+        </div>
+      </article>
+
+      <article class="ficha">
+        <img src="img/chef.png" alt="Chef, con gorro de cocinero, overol blanco y un cuchillo">
+        <div>
+          <p class="ceja">Noche 2</p>
+          <h3>Chef</h3>
+          <p>Gorro de cocinero, overol blanco manchado y un cuchillo. Entra a partir de la noche 2. Se anuncia con el metal, la respiración, la risa y la radio.</p>
+        </div>
+      </article>
+
+      <article class="ficha">
+        <img src="img/sombra.png" alt="Sombra, figura oscura con costillas marcadas y ojos rojos">
+        <div>
+          <p class="ceja">Noche 3</p>
+          <h3>Sombra</h3>
+          <p>Cuerpo oscuro, costillas marcadas y ojos rojos. Desde la noche 3 es quien manda. La linterna es lo único que la hace retirarse. Si la batería se acaba y ella ya está en juego, es quien entra.</p>
+        </div>
+      </article>
+
+      <article class="ficha">
+        <img src="img/ente.png" alt="Ente, con penacho verde, cráneo y marcas rojas">
+        <div>
+          <p class="ceja">Noche 3</p>
+          <h3>Ente</h3>
+          <p>Penacho verde, cráneo con ojos rojos y marcas sobre la ropa oscura. Desde la noche 3 camina con Sombra: es su mano derecha. La luz no lo ahuyenta. Si lo alumbras, se enoja y se mueve más rápido.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="bloque" id="final">
+      <p class="ceja">07 — Cómo termina</p>
+      <h2>Perder no borra la noche.</h2>
+      <div class="columnas">
+        <p>Si te atrapan, se ve la pantalla de la muerte y vuelves al menú. La noche guardada no cambia: puedes intentar la misma otra vez.</p>
+        <p>Si llegas a las 6 en las noches 1, 2 o 3, una tarjeta negra anuncia la siguiente y el juego sigue. En la noche 4 no hay otra noche: se ve el final y, al terminar, regresas al menú de inicio. La partida vuelve a la noche 1.</p>
+      </div>
+    </section>
+
+    <section class="equipo" id="equipo">
+      <div class="equipo-cabeza">
+        <p class="ceja">08 — Equipo de desarrollo</p>
+        <h2>Quienes hicieron el juego.</h2>
+        <p>El escenario en 3D, las noches, los personajes y esta presentación son de este equipo.</p>
+      </div>
+      <ol class="personas">
+        <li>
+          <span>01</span>
+          <h3>Bryan Cuauhtémoc Luz Ordoñez</h3>
+          <p>Desarrollo</p>
+        </li>
+        <li>
+          <span>02</span>
+          <h3>Edson Alejandro Velázquez Vázquez</h3>
+          <p>Desarrollo</p>
+        </li>
+        <li>
+          <span>03</span>
+          <h3>Alejandro Bautista Beltrán</h3>
+          <p>Desarrollo</p>
+        </li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>UTOM Nightmare</p>
+    <p>Aplicación web del juego. Se puede instalar y, después de abrirla una vez, sigue disponible sin conexión.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
