@@ -1,4 +1,4 @@
-var CACHE = "utom-nightmare-v8";
+var CACHE = "utom-nightmare-v9";
 var ARCHIVOS = [
   "./",
   "./index.html",
@@ -11,6 +11,8 @@ var ARCHIVOS = [
   "./img/chef.png",
   "./img/sombra.png",
   "./img/ente.png",
+  "./img/qr-computadora.png",
+  "./img/qr-telefono.png",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/favicon.png"
