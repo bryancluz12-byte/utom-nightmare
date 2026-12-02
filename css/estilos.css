@@ -301,6 +301,80 @@ h3 {
 
 .linea p { margin: 0.25rem 0 0; color: var(--suave); }
 
+.carrusel { margin-top: 1.4rem; }
+
+.carrusel-ventana {
+  overflow: hidden;
+  border-top: 1px solid var(--linea);
+}
+
+.carrusel-pista {
+  display: flex;
+  transition: transform 0.45s ease;
+}
+
+.carrusel-pista .ficha {
+  flex: 0 0 100%;
+  border-top: 0;
+  padding: 2rem 0.2rem 1.2rem;
+}
+
+.carrusel-controles {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.carrusel-antes,
+.carrusel-sigue {
+  min-width: 7.5rem;
+  min-height: 44px;
+  padding: 0.55rem 0.9rem;
+  border: 1px solid var(--linea);
+  background: transparent;
+  color: var(--texto);
+  font-family: var(--ui);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.carrusel-antes:hover,
+.carrusel-sigue:hover { border-color: var(--rojo); }
+
+.carrusel-puntos { display: flex; gap: 0.15rem; }
+
+.carrusel-punto {
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  position: relative;
+}
+
+.carrusel-punto::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  border-radius: 50%;
+  background: rgba(231, 225, 216, 0.35);
+}
+
+.carrusel-punto[aria-current="true"]::before {
+  width: 22px;
+  height: 8px;
+  margin-left: -11px;
+  border-radius: 4px;
+  background: var(--rojo);
+}
+
 .ficha {
   display: grid;
   grid-template-columns: minmax(220px, 320px) 1fr;
@@ -430,4 +504,5 @@ h3 {
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  .carrusel-pista { transition: none; }
 }
